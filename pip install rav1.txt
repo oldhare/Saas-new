@@ -1,0 +1,16 @@
+(venv) oldhare@AcerLtop:~/Рабочий стол/SaaS-Foundations$ python3 -m pip install rav --no-warn-script-location
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: rav in /home/oldhare/.local/lib/python3.14/site-packages (0.4.3)
+Requirement already satisfied: fire in /home/oldhare/.local/lib/python3.14/site-packages (from rav) (0.7.1)
+Requirement already satisfied: pyyaml in /home/oldhare/.local/lib/python3.14/site-packages (from rav) (6.0.3)
+Requirement already satisfied: requests in /home/oldhare/.local/lib/python3.14/site-packages (from rav) (2.34.2)
+Requirement already satisfied: rich in /home/oldhare/.local/lib/python3.14/site-packages (from rav) (15.0.0)
+Requirement already satisfied: termcolor in /home/oldhare/.local/lib/python3.14/site-packages (from fire->rav) (3.3.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/oldhare/.local/lib/python3.14/site-packages (from requests->rav) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in /home/oldhare/.local/lib/python3.14/site-packages (from requests->rav) (3.15)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/oldhare/.local/lib/python3.14/site-packages (from requests->rav) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in /home/oldhare/.local/lib/python3.14/site-packages (from requests->rav) (2026.4.22)
+Requirement already satisfied: markdown-it-py>=2.2.0 in /home/oldhare/.local/lib/python3.14/site-packages (from rich->rav) (4.2.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /home/oldhare/.local/lib/python3.14/site-packages (from rich->rav) (2.20.0)
+Requirement already satisfied: mdurl~=0.1 in /home/oldhare/.local/lib/python3.14/site-packages (from markdown-it-py>=2.2.0->rich->rav) (0.1.2)
+(venv) oldhare@AcerLtop:~/Рабочий стол/SaaS-Foundations$ 

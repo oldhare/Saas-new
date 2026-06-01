@@ -1,12 +1,12 @@
-description: |
+description: 
   rav is a simple tool to help run commands. 
   install with pip install rav
 
 scripts:
   install:
-    - venv/bin/pyton -m pip install -r requirements.txt
+    - venv/bin/python -m pip install -r requirements.txt
   install_dev:
-    - hvenv/bin/python -m pip install -r requirements.txt
+    - venv/bin/python -m pip install -r requirements.txt
     - venv/bin/python -m pip install -r requirements.dev.txt
   makemigrations:
     - venv/bin/python src/manage.py makemigrations

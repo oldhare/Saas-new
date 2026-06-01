@@ -1,0 +1,7 @@
+name: rav
+scripts:
+  echo: 'echo ''Hello World!
+
+    rav is working!'''
+  server: python3 -m http.server
+  win-server: python -m http.server
